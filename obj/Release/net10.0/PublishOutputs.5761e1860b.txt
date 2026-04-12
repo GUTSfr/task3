@@ -1,0 +1,7 @@
+C:\Users\bobur\LcmApi\bin\Release\net10.0\publish\LcmApi.exe
+C:\Users\bobur\LcmApi\bin\Release\net10.0\publish\appsettings.Development.json
+C:\Users\bobur\LcmApi\bin\Release\net10.0\publish\appsettings.json
+C:\Users\bobur\LcmApi\bin\Release\net10.0\publish\LcmApi.dll
+C:\Users\bobur\LcmApi\bin\Release\net10.0\publish\LcmApi.deps.json
+C:\Users\bobur\LcmApi\bin\Release\net10.0\publish\LcmApi.runtimeconfig.json
+C:\Users\bobur\LcmApi\bin\Release\net10.0\publish\LcmApi.pdb
